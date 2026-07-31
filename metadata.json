@@ -1,19 +1,19 @@
 {
   "meta": {
     "build": {
-      "build-date": "2026-06-09",
-      "codified-date": "2026-05-19",
+      "build-date": "2026-07-31",
+      "codified-date": "2026-03-30",
       "platform": {
         "reproducible": "false",
-        "version": "2.18.17.dev679"
+        "version": "2.19.5.dev402"
       },
       "repositories": [
         {
-          "commit": "2dffa79366c65f83794bda902e0090ae0521dd81",
+          "commit": "8330eab1b8937335d3076b437738b19b056affaf",
           "name": "kiowatribe/law-xml"
         },
         {
-          "commit": "e86904a14fd490476e3263dcbbd07cb7df431e01",
+          "commit": "6cd6f174d383df0f949334ff501d6d58290290db",
           "name": "kiowatribe/law-xml-codified-preview"
         }
       ],
