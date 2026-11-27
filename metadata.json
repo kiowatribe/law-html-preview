@@ -9,11 +9,11 @@
       },
       "repositories": [
         {
-          "commit": "9defd054c64effa76caa6827dbe0a282ee172918",
+          "commit": "85bdf9245ec6a71afff426d14962a39a33d5031a",
           "name": "kiowatribe/law-xml"
         },
         {
-          "commit": "a0031db3bb289ef0e976c67ffe56a4234f469f1b",
+          "commit": "11f7d3a85a1b1d1e93f1f5302009fd9d2b93bc9f",
           "name": "kiowatribe/law-xml-codified-preview"
         }
       ],
